@@ -1,0 +1,1 @@
+# Python-ile-v-cut-kitle-endeksi-hesaplay-c-
